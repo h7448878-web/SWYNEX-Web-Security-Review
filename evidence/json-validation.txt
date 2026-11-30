@@ -1,0 +1,20 @@
+Endpoint: GET /rest/products/search?q=apple
+
+Valid JSON: True
+API Status: success
+Results: 3
+
+Product fields:
+id
+name
+description
+price
+deluxePrice
+image
+createdAt
+updatedAt
+deletedAt
+
+Conclusion:
+The API returned valid JSON with three matching products.
+No response-format issue was observed.

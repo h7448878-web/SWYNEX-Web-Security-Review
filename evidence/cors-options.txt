@@ -1,0 +1,10 @@
+HTTP/1.1 204 No Content
+Access-Control-Allow-Origin: *
+Access-Control-Allow-Methods: GET,HEAD,PUT,PATCH,POST,DELETE
+Vary: Access-Control-Request-Headers
+Access-Control-Allow-Headers: Content-Type
+Content-Length: 0
+Date: Mon, 30 Nov 2026 15:57:46 GMT
+Connection: keep-alive
+Keep-Alive: timeout=5
+

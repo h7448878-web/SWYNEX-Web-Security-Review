@@ -1,0 +1,28 @@
+# Secrets and credentials
+.env
+.env.*
+*.pem
+*.key
+*.p12
+*.pfx
+*credentials*
+*password*
+
+# Database and capture files
+*.kdbx
+*.sqlite
+*.db
+*.pcap
+*.pcapng
+*.cap
+
+# Logs and temporary files
+*.log
+*.tmp
+__pycache__/
+*.pyc
+
+# Local editor files
+.vscode/
+.idea/
+evidence/main.js
